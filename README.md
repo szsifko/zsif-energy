@@ -15,7 +15,7 @@
 All sensors belong to the device **Netz Burgenland Smart Meter**.
 
 | Sensor | Unit |
-|---|---|
+| --- | --- |
 | `grid_import_energy_today` / `grid_export_energy_today` | kWh |
 | `grid_import_energy_yesterday` / `grid_export_energy_yesterday` | kWh |
 | `grid_import_power` / `grid_export_power` | W |
@@ -29,7 +29,7 @@ State topics live under `zsif/gridmeter/...`, availability under `zsif/gridmeter
 Settings are in `src/Zsif.Energy.Worker/appsettings.json`. Credentials and metering points must not be committed; set them via user secrets (local) or environment variables (server).
 
 | Key | Description |
-|---|---|
+| --- | --- |
 | `Smartmeter:Username` / `Smartmeter:Password` | Portal login |
 | `Smartmeter:ImportMeteringPoint` / `Smartmeter:ExportMeteringPoint` | Metering point IDs |
 | `Smartmeter:PollInterval` | Poll interval (default `00:15:00`) |
@@ -111,4 +111,4 @@ Build and copy a new release as above, then run `bash zsif-energy-linux-x64/inst
 - [x] MQTT publishing with Home Assistant discovery
 - [ ] House consumption via Fronius Solar API
 - [x] Deployment files for a Debian LXC as systemd service
-- [ ] First deployment and check in Home Assistant
+- [x] First deployment and check in Home Assistant
